@@ -244,3 +244,23 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
  .practice-detail-visual,.practice-detail-visual img{height:240px;min-height:240px}
  .practice-detail-main{padding:0}
 }
+
+
+/* User-approved Supreme Court of India front-elevation reference image */
+:root{--supreme-court-bg:url("https://t3.ftcdn.net/jpg/02/59/14/28/360_F_259142855_OkCubLwjzkkJeYYyjIiUkyB7CV7kKiUY.jpg")}
+.hero,.page-hero{position:relative;isolation:isolate;overflow:hidden}
+.hero:before,.page-hero:before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),var(--supreme-court-bg);
+ background-repeat:no-repeat;background-position:center center;background-size:cover;
+ transform:scale(1.015);animation:heroReveal 1.25s cubic-bezier(.2,.8,.2,1) both
+}
+.hero:after{z-index:0;pointer-events:none;background:linear-gradient(0deg,rgba(35,23,18,.24),transparent 45%)}
+.hero-content,.hero-kicker,.hero-side,.hero-index,.hero-scroll,.hero-watermark,.hero-overline,.hero-bottom{position:relative;z-index:1}
+.page-hero:before{background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),var(--supreme-court-bg);background-position:center 48%;background-size:cover}
+.page-hero>*{position:relative;z-index:1}
+@media(max-width:850px){
+ .hero:before,.page-hero:before{background-position:center center}
+ .hero:before{background-image:linear-gradient(90deg,rgba(38,25,20,.72),rgba(55,34,26,.4)),var(--supreme-court-bg)}
+}
+@media(prefers-reduced-motion:reduce){.hero:before,.page-hero:before{animation:none;transform:none}}
