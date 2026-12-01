@@ -622,3 +622,23 @@ img{max-width:100%;height:auto}
 @media(min-width:761px){
   .footer-social{margin-top:22px}
 }
+
+/* Persistent site-wide navigation */
+.header{
+  position:fixed !important;
+  top:0;
+  left:0;
+  right:0;
+  width:100%;
+  z-index:1000;
+  isolation:isolate;
+  box-shadow:0 2px 14px rgba(0,0,0,.12);
+}
+body{padding-top:88px}
+html{scroll-padding-top:104px}
+@media(max-width:850px){
+  body{padding-top:72px}
+  html{scroll-padding-top:88px}
+  .header{position:fixed !important}
+  .nav{z-index:1001}
+}
