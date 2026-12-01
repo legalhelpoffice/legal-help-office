@@ -27,3 +27,13 @@ export const process = [
   ["05","Represent & resolve","Negotiation, mediation, litigation or other competent proceedings."],
   ["06","Enforce & comply","Implementation of orders, judgments, settlements and obligations."]
 ];
+
+export const courts = [
+  {title:"Supreme Court of India",detail:"Constitutional and appellate jurisdiction",image:"https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg",alt:"Front view of the Supreme Court of India building"},
+  {title:"High Court of Gujarat",detail:"Writ, appellate, supervisory and other proceedings",image:"https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=85",alt:"Legal volumes and court reference books"},
+  {title:"Civil Courts",detail:"Civil suits, injunctions, recovery and execution",image:"https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1000&q=85",alt:"Courtroom and legal proceedings"},
+  {title:"Family Courts",detail:"Matrimonial, maintenance, custody and family matters",image:"https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=85",alt:"Family members together"},
+  {title:"Revenue Authorities & Tribunals",detail:"Land records, mutation, revenue appeals and revisions",image:"https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=85",alt:"Property and land matters"},
+  {title:"Consumer Disputes Redressal Commissions",detail:"Consumer claims and statutory remedies",image:"https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=85",alt:"Legal documents and case files"},
+  {title:"Other Competent Forums",detail:"Judicial and quasi-judicial authorities, as applicable",image:"https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1000&q=85",alt:"Professional legal consultation"}
+];
