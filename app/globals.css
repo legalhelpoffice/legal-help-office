@@ -59,3 +59,118 @@ html{overflow-x:clip;scroll-padding-top:90px}body{min-width:320px;overflow-x:cli
 .image-credit{border-top:1px solid #242424;padding-top:14px;margin-top:14px;font:10px/1.6 var(--sans);color:#777}.image-credit a{color:#aaa;text-decoration:underline;text-underline-offset:3px}
 @keyframes navDrop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:850px){.nav-open{animation:navDrop .32s cubic-bezier(.2,.8,.2,1) both}.nav>a{padding:4px 0}.nav .nav-contact{margin-top:4px}.hero{min-height:640px}.hero:after{background-position:60% center}}
+
+/* SUPREME COURT OF INDIA INSPIRED PALETTE — sandstone, ivory, deep indigo and muted brass */
+:root{
+ --black:#29221e;--ink:#29231f;--paper:#f4eee3;--white:#fffaf1;--muted:#786d62;--line:#d9c9b5;
+ --sans:'Source Sans 3',Arial,sans-serif;--serif:'Libre Baskerville',Georgia,serif;
+ --court-red:#8d3b2f;--court-red-dark:#64271f;--court-blue:#172d43;--court-gold:#b18a50;--stone:#dfc9a9;
+}
+html,body{background:#f4eee3;color:#29231f}
+body{background:#f4eee3}
+.header{background:#eee2ce;color:#2b2722;border-bottom:1px solid #cdb99d;box-shadow:0 3px 18px #4d342014}
+.brand-name{color:#302720}.brand-name small{color:#766759}
+.brand-mark img{filter:none;mix-blend-mode:multiply}
+.nav>a{color:#51453b}.nav>a:hover{color:#8d3b2f}
+.nav>a:not(.nav-contact):after{background:#9a513c}
+.nav .nav-contact{border:1px solid #9a7150;color:#fff;background:#7c352a}
+.nav .nav-contact:hover{background:#61291f;color:#fff;border-color:#61291f}
+.menu-toggle{color:#342b24}
+.hero{background:#7b392d;color:#fff8ed}
+.hero:before{background:linear-gradient(90deg,rgba(40,27,22,.87) 0%,rgba(76,39,30,.67) 52%,rgba(41,34,28,.22) 100%),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=2000") center 45%/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(61,30,23,.08),rgba(61,30,23,.18))}
+.hero-kicker,.hero-overline,.hero-side,.hero-index,.hero-scroll{color:#f0d9b6}
+.hero-kicker span:last-child,.hero-side span,.hero-index span{color:#dfb98b}
+.hero h1,.page-hero h1{color:#fff8ed}
+.hero h1 em,.page-hero h1 em,.section-heading h2 em,.profile-copy h2 em,.closing h2 em,.knowledge-inner h2 em{color:#e3bd85}
+.hero-watermark{color:#fff2df12}
+.circle-link{border-color:#e6c99f;color:#fff5e6}.circle-link:hover{background:#e6c99f;color:#43251d}
+.section-pad{background:#f4eee3}
+.intro,.profile,.closing{background:#f4eee3}
+.display-copy,.section-heading h2,.profile-copy h2,.closing h2,.page-content h2,.page-content h3{color:#30271f}
+.display-copy span{color:#936b50}
+.section-label{color:#876e58}
+.intro-text p:not(.lead),.profile-copy>p:not(.profile-pre):not(.lead),.page-content p,.section-heading>p{color:#66594d}
+.lead{color:#43372e}
+.intro-rule{border-color:#d4c2aa;color:#947d67}
+.practice-section{background:#782f28;color:#fff5e8}
+.practice-section .section-label.light{color:#e4c49b}
+.practice-section .section-heading h2{color:#fff4e4}
+.practice-section .section-heading h2 em{color:#e6c08b}
+.practice-section .section-heading>p{color:#e2cdb4}
+.practice-list{border-color:#a76858}
+.practice-row{border-color:#a76858}
+.practice-row:hover{color:#f2d4a5;background:#ffffff0b}
+.practice-no,.practice-desc{color:#e0c4a9}
+.practice-title{color:#fff6e9}
+.practice-arrow{color:#e6c18d}
+.light-link{color:#fff2df;border-color:#d1a77b}
+.profile-photo{background:linear-gradient(145deg,#d7c3a6,#a8795a 52%,#55382f)}
+.profile-photo:before,.profile-photo:after{border-color:#fff7e45c}
+.profile-monogram{color:#fff3dfad}
+.photo-caption{color:#fff5e8}
+.profile-pre{color:#8b715a}
+.qualifications{border-color:#d6c5ae}
+.qualifications span{border-color:#d6c5ae;color:#67574a}
+.method{background:#e8dcc9}
+.method .section-label{color:#896b4e}
+.method .section-heading h2{color:#30271f}
+.method-grid{border-color:#d2bea2}
+.method-card{background:#efe5d6;border-color:#d2bea2}
+.method-card:hover{background:#f8f0e4}
+.method-card span{color:#9b7956}
+.method-card h3{color:#47352a}
+.method-card p{color:#756455}
+.knowledge-band{background:#172d43;color:#fff4e6}
+.knowledge-band:after{background:linear-gradient(90deg,rgba(17,39,59,.94),rgba(22,44,65,.78) 56%,rgba(22,44,65,.44)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice%27s_Court.jpg?width=1800") center/cover no-repeat;opacity:1}
+.knowledge-band .section-label{color:#e2c59e}
+.knowledge-inner h2{color:#fff5e8}
+.knowledge-inner h2 em{color:#e0bd86}
+.knowledge-inner>p{color:#e0d1bd}
+.knowledge-symbol{color:#f3dfc21a}
+.closing h2 em{color:#94654a}
+.solid-link{background:#81392d;color:#fff7e9}
+.solid-link:hover{background:#61271f}
+.footer{background:#172d43;color:#fff2df;border-top:5px solid #9a543d}
+.footer-top p{color:#d4c3ad}
+.footer-brand{color:#fff5e8}.footer-brand span{color:#c2ad91}
+.footer-links a,.footer-address{color:#d8c7b1}
+.footer-address a{color:#fff1dc}
+.footer-bottom{border-color:#45596b;color:#c3b39f}
+.image-credit{color:#c3b39f}.image-credit a{color:#f0d7b1}
+.whatsapp{background:#fff8ed;color:#392b22;border-color:#d6c2a6}
+.page-shell{background:#f4eee3}
+.page-hero{background:#813a2e;color:#fff5e8}
+.page-hero:before{background:linear-gradient(90deg,rgba(55,29,23,.91),rgba(93,45,34,.7) 58%,rgba(52,35,29,.45)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=1800") center 46%/cover no-repeat}
+.page-hero .section-label{color:#e7cba6}
+.page-hero>p{color:#f0d8b9}
+.page-content{background:#f4eee3}
+.page-content h2,.page-content h3{color:#34291f}
+.page-content .lead{color:#43352a}
+.clean-list li{border-color:#d9c9b5;color:#65574b}
+.clean-list li:before{color:#9b624b}
+.credential-band{background:#172d43;color:#fff2df}
+.credential-band span{color:#c9b89f}
+.credential-band strong{color:#fff3e2}
+.credential-band i{color:#c09b6c}
+.practice-detail{border-color:#d9c9b5}
+.practice-detail-head span{color:#986f50}
+.disclaimer-note{border-color:#d9c9b5;color:#6e5c4b}
+.process-row{border-color:#d9c9b5}
+.process-row>span{color:#9a7655}
+.process-row h2{color:#382c23}
+.process-row p{color:#706052}
+.principles{background:#e8dcc9}
+.principle-grid h3{color:#403127}
+.principle-grid p{color:#756456}
+.topic-card{border-color:#d9c9b5;background:#f8f2e8}
+.topic-card:hover,.blog-card:hover{border-color:#a56d4b;box-shadow:0 16px 34px #57351a18}
+.text-link{color:#71372c;border-color:#b98b69}
+.light-link{color:#fff2df}
+a,button{ -webkit-tap-highlight-color:transparent}
+@media(max-width:850px){
+ .nav{background:#eee2ce;box-shadow:0 12px 25px #34261c20}
+ .nav>a{color:#4b3a2e}
+ .nav .nav-contact{color:#fff}
+ .hero:before{background-position:58% center}
+}
