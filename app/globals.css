@@ -393,3 +393,97 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
 .credential-band-inline span{font:11px var(--mono);padding:0 16px;border-right:1px solid var(--line)}
 .credential-band-inline span:first-child{padding-left:0}.credential-band-inline span:last-child{border:0}
 @media(max-width:850px){.about-profile{grid-template-columns:1fr;gap:36px}.about-portrait{height:460px;max-width:100%}}
+
+ 
+/* Responsive layout and final presentation corrections */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+*,*::before,*::after{min-width:0}
+main,.page-shell,section,article{max-width:100%}
+img{max-width:100%;height:auto}
+.hero h1{max-width:100%;font-size:clamp(46px,7vw,104px);overflow-wrap:break-word}
+.hero-content{width:min(100%,980px)}
+.header{gap:clamp(12px,2vw,28px)}
+.nav{gap:clamp(12px,1.8vw,28px)}
+.nav>a{white-space:nowrap}
+.profile-photo{width:100%;max-width:560px;min-height:360px}
+.advocate-portrait{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 20%!important}
+.about-portrait{width:100%;max-width:500px}
+.about-portrait img{object-fit:cover;object-position:center 20%}
+.forum-card-copy>span,.practice-card-index,.practice-no,.practice-detail-head>span,.process-row>span,.hero-index{display:none!important}
+.practice-row{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 24px}
+.practice-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.forum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.practice-card,.forum-card,.practice-card-body,.forum-card-copy{min-width:0}
+.practice-card h3,.forum-card h3{overflow-wrap:anywhere}
+.practice-card-image img,.forum-image img{width:100%;height:100%;object-fit:cover}
+.practice-card-desc{min-height:0}
+.practice-card-items li{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ .header{padding-left:4vw;padding-right:4vw}
+ .nav{gap:12px}
+ .nav>a{font-size:10px}
+ .nav .nav-contact{padding:11px 12px}
+}
+@media(max-width:1000px){
+ .menu-toggle{display:block}
+ .nav{display:none;position:absolute;top:72px;left:0;right:0;max-height:calc(100svh - 72px);overflow-y:auto;background:#eee2ce;padding:24px 6vw 32px;flex-direction:column;align-items:stretch;gap:16px}
+ .nav-open{display:flex}
+ .nav>a{font-size:14px;white-space:normal;padding:8px 0}
+ .nav .nav-contact{justify-content:space-between}
+ .practice-card-grid,.forum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .forum-preview-grid{grid-template-columns:1fr}
+ .forum-preview-main{height:clamp(240px,48vw,390px)}
+ .section-pad{padding:clamp(56px,8vw,90px) 6vw}
+ .page-content{padding:clamp(48px,7vw,70px) 6vw}
+ .page-hero{padding:clamp(56px,8vw,78px) 6vw;min-height:0}
+ .about-profile{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5vw}
+ .about-portrait{height:clamp(340px,48vw,470px)}
+ .profile{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5vw}
+ .profile-photo{height:clamp(360px,50vw,470px)}
+ .footer-top{gap:24px}
+}
+@media(max-width:700px){
+ .about-profile,.profile,.intro-grid,.two-col,.contact-grid{grid-template-columns:1fr;gap:32px}
+ .about-portrait{height:min(115vw,480px);max-width:100%}
+ .profile-photo{height:min(115vw,480px);max-width:100%}
+ .forum-heading,.catalog-heading,.section-heading{display:block}
+ .forum-heading>p,.catalog-heading>p,.section-heading>p{margin-top:18px}
+ .practice-card-grid,.forum-grid{grid-template-columns:1fr}
+ .practice-card-image{height:clamp(190px,58vw,270px)}
+ .forum-image{height:clamp(190px,58vw,260px)}
+ .practice-row{grid-template-columns:minmax(0,1fr) 20px}
+ .practice-desc{display:none}
+ .hero{min-height:600px;height:auto;padding:100px 6vw 90px}
+ .hero-kicker{left:6vw;top:32px}
+ .hero-side{display:none}
+ .hero h1{font-size:clamp(42px,11.5vw,72px);line-height:1.02}
+ .hero-bottom{align-items:center;gap:14px;margin-top:28px}
+ .hero-bottom p{max-width:calc(100% - 70px);font-size:12px}
+ .page-hero h1{font-size:clamp(42px,11vw,68px);overflow-wrap:anywhere}
+ .forum-preview-main{height:clamp(220px,65vw,330px)}
+ .forum-preview-side>div{padding:18px 20px}
+ .method-grid{grid-template-columns:1fr}
+ .topic-grid{grid-template-columns:1fr}
+ .blog-grid{grid-template-columns:1fr}
+ .footer-top{grid-template-columns:1fr}
+ .footer-top>div:first-child{grid-column:auto}
+ .footer-bottom{flex-direction:column}
+ .credential-band-inline{flex-wrap:wrap;gap:8px}
+ .credential-band-inline span{padding:0 10px}
+}
+@media(max-width:380px){
+ .brand-name{font-size:8px}
+ .brand-name small{font-size:7px}
+ .hero h1{font-size:clamp(39px,10.8vw,48px)}
+ .section-pad{padding-left:5vw;padding-right:5vw}
+ .page-content{padding-left:5vw;padding-right:5vw}
+ .practice-detail-list{padding-left:5vw;padding-right:5vw}
+ .whatsapp{right:12px;bottom:12px}
+}
+@media(orientation:landscape) and (max-height:520px) and (max-width:1000px){
+ .hero{min-height:520px;padding-top:90px}
+ .nav{max-height:calc(100svh - 72px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .practice-card,.forum-card,.practice-card-image img,.forum-image img,.advocate-portrait{transition:none!important}
+}
