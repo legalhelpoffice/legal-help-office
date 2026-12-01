@@ -28,6 +28,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Build static website
         run: npm run build
+      - name: Preserve Next.js assets on GitHub Pages
+        run: touch ./out/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
