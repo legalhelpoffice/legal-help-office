@@ -29,11 +29,11 @@ export const process = [
 ];
 
 export const courts = [
-  {title:"Supreme Court of India",detail:"Constitutional and appellate jurisdiction",image:"https://upload.wikimedia.org/wikipedia/commons/7/7b/Supreme_Court_of_India_01.jpg",alt:"Supreme Court of India building in New Delhi"},
+  {title:"Supreme Court of India",detail:"Constitutional and appellate jurisdiction",image:"https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg",alt:"Front view of the Supreme Court of India building"},
   {title:"High Court of Gujarat",detail:"Writ, appellate, supervisory and other proceedings",image:"https://upload.wikimedia.org/wikipedia/commons/f/f7/Gujarat-High-Court.jpg",alt:"Front view of the High Court of Gujarat building in Sola, Ahmedabad"},
   {title:"Civil Courts",detail:"Civil suits, injunctions, recovery and execution",image:"https://cdnbbsr.s3waas.gov.in/s3ec01cc431fd7ec4437de061c2577a460/uploads/bfi_thumb/2022111745-qkj6zube9bg986tsxb1sh00cinje1y9dxwfnbzxvie.jpg",alt:"City Civil and Sessions Court Ahmedabad building"},
   {title:"Family Courts",detail:"Matrimonial, maintenance, custody and family matters",image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1200px-Supreme_Court_of_India_01.jpg",alt:"Supreme Court of India building, representing a formal judicial forum"},
-  {title:"Revenue Authorities & Tribunals",detail:"Land records, mutation, revenue appeals and revisions",image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/District_Court_-_Junagadh_-_Gujarat_-_DSC001.jpg/1200px-District_Court_-_Junagadh_-_Gujarat_-_DSC001.jpg",alt:"District Court building in Junagadh, Gujarat"},
+  {title:"Revenue Authorities & Tribunals",detail:"Land records, mutation, revenue appeals and revisions",image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/District_Court_-_Junagadh_-_Gujarat_-_DSC001.jpg/1280px-District_Court_-_Junagadh_-_Gujarat_-_DSC001.jpg",alt:"District Court building in Junagadh, Gujarat"},
   {title:"Consumer Disputes Redressal Commissions",detail:"Consumer claims and statutory remedies",image:"https://cdnbbsr.s3waas.gov.in/s3ec01cc431fd7ec4437de061c2577a460/uploads/bfi_thumb/2022111745-qkj6zube9bg986tsxb1sh00cinje1y9dxwfnbzxvie.jpg",alt:"City Civil and Sessions Court Ahmedabad building"},
   {title:"Other Competent Forums",detail:"Judicial and quasi-judicial authorities, as applicable",image:"https://upload.wikimedia.org/wikipedia/commons/f/f7/Gujarat-High-Court.jpg",alt:"High Court of Gujarat building in Ahmedabad"}
 ];
