@@ -229,3 +229,18 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
  .hero:before,.page-hero:before{background-position:center 30%}
 }
 @media(prefers-reduced-motion:reduce){.practice-detail-visual img{transition:none!important}}
+
+.practice-detail-list{padding:0 10vw}
+.practice-detail{margin:0;overflow:hidden}
+.practice-detail-visual{display:block;margin:0;min-width:0;align-self:stretch}
+.practice-detail-visual img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.practice-detail-main{min-width:0;padding:6px 0}
+.practice-detail-copy{margin-top:20px}
+.practice-detail-head h2{margin:0}
+.practice-detail-copy .lead{color:#514438}
+.practice-detail-visual figcaption{max-width:calc(100% - 42px);line-height:1.4}
+@media(max-width:850px){
+ .practice-detail-list{padding:0 7vw}
+ .practice-detail-visual,.practice-detail-visual img{height:240px;min-height:240px}
+ .practice-detail-main{padding:0}
+}
