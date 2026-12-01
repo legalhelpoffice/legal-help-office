@@ -4,7 +4,7 @@ export const site = {
   phone: "+91 8866444222",
   whatsapp: "918866444222",
   location: "Ahmedabad, Gujarat, India",
-  url: "https://legalhelpoffice.in",
+  url: "https://legalhelpoffice.github.io/legal-help-office",
   tagline: "Legal Clarity. Strategic Counsel. Principled Advocacy.",
   logo: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlPnDtKY8DTI190mEKU1tAT1_nzOKRe1wAskVHW4z6gh1Rp02uzEbs_GqftO_dbJrKrcR16p_QlhVtqXgLJo5NF-JVTA-qaxew_3Ne-oJ3lgI_9C753RuY_DQaVucKQ_hAE0axDg=s1360-w1360-h1020-rw"
 };
