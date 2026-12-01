@@ -1,18 +1,13 @@
 import type {Metadata} from "next";
 import Link from "next/link";
-import {ArrowUpRight} from "lucide-react";
+import {ArrowUpRight,Landmark,Scale} from "lucide-react";
 import Reveal from "@/components/Reveal";
-import {practices} from "@/lib/site";
-export const metadata:Metadata={title:"Areas of Practice | Legal Help Office",description:"Civil and commercial litigation, financial recovery, matrimonial disputes, property, real estate, contracts and dispute resolution in Ahmedabad, Gujarat."};
-export default function Practice(){
- return <article className="page-shell">
-  <div className="page-hero"><div className="section-label">LEGAL HELP OFFICE / PRACTICE</div><h1>Legal matters.<br/><em>Strategic representation.</em></h1><p>Litigation. Advisory. Negotiation. Resolution.</p></div>
-  <div className="practice-intro page-content"><p className="lead">Every dispute has its own facts, legal dimensions and practical consequences. Our practice focuses on considered assessment and the remedies available before competent authorities.</p><p>Legal representation is subject to professional obligations, jurisdiction, conflict checks and acceptance of engagement.</p></div>
-  <div className="practice-detail-list">{practices.map(p=><Reveal key={p.title}><section className="practice-detail">
-   <figure className="practice-detail-visual"><img src={p.image} alt={p.imageAlt} loading="lazy"/><figcaption>{p.title}</figcaption></figure>
-   <div className="practice-detail-main"><div className="practice-detail-head"><h2>{p.title}</h2></div><div className="practice-detail-copy"><p className="lead">{p.desc}</p><ul className="clean-list">{p.items.map(i=><li key={i}>{i}</li>)}</ul></div></div>
-  </section></Reveal>)}</div>
-  <div className="page-content disclaimer-note">The scope of any legal work depends on the facts, applicable law, jurisdiction and professional engagement. No outcome is guaranteed.</div>
-  <div className="page-content"><Link href="/contact" className="solid-link">Contact information <ArrowUpRight size={16}/></Link></div>
- </article>
-}
+import {practices,courts} from "@/lib/site";
+export const metadata:Metadata={title:"Courts & Areas of Practice | Legal Help Office",description:"Courts and judicial forums, together with legal matters handled by Legal Help Office in Ahmedabad and Gujarat."};
+export default function Practice(){return <article className="page-shell">
+ <div className="page-hero practice-hero"><div className="section-label">LEGAL HELP OFFICE / COURTS & PRACTICE</div><h1>Legal forums.<br/><em>Matters handled.</em></h1><p>Clear information on the forums and areas of law covered by the practice.</p></div>
+ <section className="forum-section section-pad"><div className="forum-heading"><div><div className="section-label light">COURTS & JUDICIAL FORUMS</div><h2>Representation across<br/><em>competent forums.</em></h2></div><p>Matters may involve the following courts and statutory forums, subject to jurisdiction, applicable professional permissions and acceptance of engagement.</p></div><div className="forum-grid">{courts.map((c,i)=><Reveal key={c.title} delay={i*.04}><article className="forum-card"><div className="forum-image"><img src={c.image} alt={c.alt} loading="lazy"/></div><div className="forum-card-copy"><span>0{i+1}</span><h3>{c.title}</h3><p>{c.detail}</p></div></article></Reveal>)}</div></section>
+ <section className="practice-catalog section-pad"><div className="catalog-heading"><div><div className="section-label">AREAS OF PRACTICE</div><h2>Legal issues.<br/><em>Practical remedies.</em></h2></div><p>Explore the categories of disputes and proceedings covered by the practice.</p></div><div className="practice-card-grid">{practices.map((p,i)=><Reveal key={p.title} delay={(i%3)*.05}><article className="practice-card"><div className="practice-card-image"><img src={p.image} alt={p.imageAlt} loading="lazy"/><span className="practice-card-index">{String(i+1).padStart(2,"0")}</span></div><div className="practice-card-body"><h3>{p.title}</h3><p className="practice-card-desc">{p.desc}</p><ul className="practice-card-items">{p.items.slice(0,5).map(item=><li key={item}>{item}</li>)}</ul><span className="practice-card-count">{p.items.length} matter types</span></div></article></Reveal>)}</div></section>
+ <div className="page-content disclaimer-note">The scope of any legal work depends on facts, applicable law, jurisdiction and professional engagement. The listing of courts and practice areas is informational and does not guarantee that every category or forum is available for every matter.</div>
+ <div className="page-content"><Link href="/contact" className="solid-link">Contact information <ArrowUpRight size={16}/></Link></div>
+ </article>}
