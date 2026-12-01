@@ -264,3 +264,21 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
  .hero:before{background-image:linear-gradient(90deg,rgba(38,25,20,.72),rgba(55,34,26,.4)),var(--supreme-court-bg)}
 }
 @media(prefers-reduced-motion:reduce){.hero:before,.page-hero:before{animation:none;transform:none}}
+
+
+/* Restore the earlier Supreme Court front-view photograph; crop tighter to prioritise the building over the sky */
+.hero:before,.page-hero:before{
+ background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),url("https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_India_front_view_02.jpg?width=2200")!important;
+ background-repeat:no-repeat!important;
+ background-size:cover!important;
+ background-position:center 76%!important;
+ transform:scale(1.10)!important;
+}
+.page-hero:before{
+ background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),url("https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_India_front_view_02.jpg?width=2200")!important;
+ background-position:center 76%!important;
+ background-size:cover!important;
+}
+@media(max-width:850px){
+ .hero:before,.page-hero:before{background-position:center 72%!important;transform:scale(1.08)!important}
+}
