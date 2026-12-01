@@ -55,3 +55,7 @@ html{overflow-x:clip;scroll-padding-top:90px}body{min-width:320px;overflow-x:cli
 @media(hover:hover){a:hover{cursor:pointer}}
 @media(prefers-reduced-motion:reduce){.hero:after,.hero-content,.hero-overline,.hero h1,.hero-bottom,.page-hero:before{animation:none!important}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 @media(max-width:850px){.hero:after{background-position:58% center}.page-hero:before{background-position:58% center}}
+
+.image-credit{border-top:1px solid #242424;padding-top:14px;margin-top:14px;font:10px/1.6 var(--sans);color:#777}.image-credit a{color:#aaa;text-decoration:underline;text-underline-offset:3px}
+@keyframes navDrop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.nav-open{animation:navDrop .32s cubic-bezier(.2,.8,.2,1) both}.nav>a{padding:4px 0}.nav .nav-contact{margin-top:4px}.hero{min-height:640px}.hero:after{background-position:60% center}}
