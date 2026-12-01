@@ -20,12 +20,12 @@ export const practices = [
   {title:"Negotiation, Mediation & Resolution",image:"https://cdnbbsr.s3waas.gov.in/s3ec038b9e7ab295e87570551db122a04c/uploads/2023/10/2023100564-1024x683.jpg",imageAlt:"Professional discussion around a table",desc:"Resolution where possible. Litigation where necessary.",items:["Pre-litigation negotiations","Commercial and matrimonial settlements","Mediation and conciliation","Arbitration-related proceedings","Settlement drafting and enforcement"]}
 ];
 export const process = [
-  ["01","Understand the matter","The dispute, its background, parties and the legal outcome sought."],
-  ["02","Examine facts & evidence","Documents, agreements, correspondence, financial records and electronic material."],
-  ["03","Research & assess the law","Statutes, procedure, precedents, limitation and jurisdiction."],
-  ["04","Evaluate strategy","Available remedies, potential risks and practical implications."],
-  ["05","Represent & resolve","Negotiation, mediation, litigation or other competent proceedings."],
-  ["06","Enforce & comply","Implementation of orders, judgments, settlements and obligations."]
+  ["Understand the matter","The dispute, its background, parties and the legal outcome sought."],
+  ["Examine facts & evidence","Documents, agreements, correspondence, financial records and electronic material."],
+  ["Research & assess the law","Statutes, procedure, precedents, limitation and jurisdiction."],
+  ["Evaluate strategy","Available remedies, potential risks and practical implications."],
+  ["Represent & resolve","Negotiation, mediation, litigation or other competent proceedings."],
+  ["Enforce & comply","Implementation of orders, judgments, settlements and obligations."]
 ];
 
 export const courts = [
