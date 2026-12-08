@@ -4,8 +4,7 @@ const nextConfig = {
   reactStrictMode: true,
   output: "export",
   trailingSlash: true,
-  basePath: "/legal-help-office",
-  assetPrefix: "/legal-help-office/",
+  // The custom domain serves from the domain root, not the GitHub project subpath.
   images: { unoptimized: true }
 };
 export default nextConfig;
