@@ -76,7 +76,7 @@ body{background:#f4eee3}
 .nav .nav-contact:hover{background:#61291f;color:#fff;border-color:#61291f}
 .menu-toggle{color:#342b24}
 .hero{background:#7b392d;color:#fff8ed}
-.hero:before{background:linear-gradient(90deg,rgba(40,27,22,.87) 0%,rgba(76,39,30,.67) 52%,rgba(41,34,28,.22) 100%),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=2000") center 45%/cover no-repeat}
+.hero:before{background:linear-gradient(90deg,rgba(40,27,22,.87) 0%,rgba(76,39,30,.67) 52%,rgba(41,34,28,.22) 100%),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=1200") center 45%/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(61,30,23,.08),rgba(61,30,23,.18))}
 .hero-kicker,.hero-overline,.hero-side,.hero-index,.hero-scroll{color:#f0d9b6}
 .hero-kicker span:last-child,.hero-side span,.hero-index span{color:#dfb98b}
@@ -121,7 +121,7 @@ body{background:#f4eee3}
 .method-card h3{color:#47352a}
 .method-card p{color:#756455}
 .knowledge-band{background:#172d43;color:#fff4e6}
-.knowledge-band:after{background:linear-gradient(90deg,rgba(17,39,59,.94),rgba(22,44,65,.78) 56%,rgba(22,44,65,.44)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice%27s_Court.jpg?width=1800") center/cover no-repeat;opacity:1}
+.knowledge-band:after{background:linear-gradient(90deg,rgba(17,39,59,.94),rgba(22,44,65,.78) 56%,rgba(22,44,65,.44)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice%27s_Court.jpg?width=1000") center/cover no-repeat;opacity:1}
 .knowledge-band .section-label{color:#e2c59e}
 .knowledge-inner h2{color:#fff5e8}
 .knowledge-inner h2 em{color:#e0bd86}
@@ -140,7 +140,7 @@ body{background:#f4eee3}
 .whatsapp{background:#fff8ed;color:#392b22;border-color:#d6c2a6}
 .page-shell{background:#f4eee3}
 .page-hero{background:#813a2e;color:#fff5e8}
-.page-hero:before{background:linear-gradient(90deg,rgba(55,29,23,.91),rgba(93,45,34,.7) 58%,rgba(52,35,29,.45)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=1800") center 46%/cover no-repeat}
+.page-hero:before{background:linear-gradient(90deg,rgba(55,29,23,.91),rgba(93,45,34,.7) 58%,rgba(52,35,29,.45)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Building_of_The_Supreme_Court_of_India.jpg?width=1200") center 46%/cover no-repeat}
 .page-hero .section-label{color:#e7cba6}
 .page-hero>p{color:#f0d8b9}
 .page-content{background:#f4eee3}
@@ -184,10 +184,10 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
 .practice-title{font-weight:700}
 .lead{font-family:var(--sans);font-weight:500;letter-spacing:0;line-height:1.65}
 .section-label,.hero-kicker,.hero-overline,.hero-side,.hero-scroll,.hero-index,.intro-rule,.practice-no,.practice-desc,.practice-detail-head span,.process-row>span,.blog-meta,.topic-card>span,.profile-pre,.photo-caption,.footer-brand span,.footer-bottom,.contact-form label,.contact-detail span{font-family:var(--sans);font-weight:600;letter-spacing:.09em}
-.hero:before,.page-hero:before{background-image:linear-gradient(90deg,rgba(43,28,22,.84),rgba(68,37,29,.54) 54%,rgba(36,31,28,.18)),url("https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg");background-position:center 34%;background-size:cover}
+.hero:before,.page-hero:before{background-image:linear-gradient(90deg,rgba(43,28,22,.84),rgba(68,37,29,.54) 54%,rgba(36,31,28,.18)),url("https://i.pinimg.com/736x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg");background-position:center 34%;background-size:cover}
 .hero:after{background:linear-gradient(180deg,rgba(39,27,23,.02),rgba(39,27,23,.2))}
 .page-hero:before{background-position:center 32%}
-.knowledge-band:after{background-image:linear-gradient(90deg,rgba(17,39,59,.95),rgba(22,44,65,.76) 58%,rgba(22,44,65,.38)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice%27s_Court.jpg?width=1800");background-position:center;background-size:cover}
+.knowledge-band:after{background-image:linear-gradient(90deg,rgba(17,39,59,.95),rgba(22,44,65,.76) 58%,rgba(22,44,65,.38)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice%27s_Court.jpg?width=1000");background-position:center;background-size:cover}
 .practice-no,.practice-detail-head>span,.process-row>span,.hero-index,.intro-rule>span:first-child,.blog-meta>span:last-child,.topic-card>span{display:none!important}
 .practice-row{grid-template-columns:1.3fr 1fr 24px}
 .practice-detail-head{display:block}
@@ -267,14 +267,14 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
 
 /* Restore the earlier Supreme Court front-view photograph; crop tighter to prioritise the building over the sky */
 .hero:before,.page-hero:before{
- background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),url("https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
+ background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),url("https://i.pinimg.com/736x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
  background-repeat:no-repeat!important;
  background-size:cover!important;
  background-position:center 76%!important;
  transform:scale(1.10)!important;
 }
 .page-hero:before{
- background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),url("https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
+ background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),url("https://i.pinimg.com/736x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
  background-position:center 76%!important;
  background-size:cover!important;
 }
@@ -285,13 +285,13 @@ h1,h2,h3,.hero h1,.page-hero h1,.display-copy,.section-heading h2,.profile-copy 
 
 /* Apply the newly supplied Supreme Court image to hero banners with the established warm gradient */
 .hero:before,.page-hero:before{
- background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),url("https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
+ background-image:linear-gradient(90deg,rgba(38,25,20,.78) 0%,rgba(55,34,26,.48) 44%,rgba(39,30,25,.18) 100%),url("https://i.pinimg.com/736x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
  background-repeat:no-repeat!important;
  background-size:cover!important;
  background-position:center center!important;
 }
 .page-hero:before{
- background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),url("https://i.pinimg.com/1200x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
+ background-image:linear-gradient(90deg,rgba(38,25,20,.8) 0%,rgba(55,34,26,.5) 48%,rgba(39,30,25,.2) 100%),url("https://i.pinimg.com/736x/83/2a/b1/832ab1ee16e0cc72a5f1a4f30b904db4.jpg")!important;
  background-position:center center!important;
 }
 @media(max-width:850px){.hero:before,.page-hero:before{background-position:center center!important}}
@@ -645,6 +645,6 @@ html{scroll-padding-top:104px}
 /* Performance: avoid blocking remote font downloads and defer off-screen media */
 :root{--sans:Arial,Helvetica,sans-serif;--serif:Georgia,"Times New Roman",serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
 img{max-width:100%;height:auto}
-img[loading="lazy"]{content-visibility:auto}
+img[loading="lazy"]{content-visibility:visible}
 .practice-card-image,.forum-image,.forum-preview-main,.about-portrait,.profile-photo{contain:layout paint}
 .practice-card-image img,.forum-image img,.forum-preview-main img,.about-portrait img,.advocate-portrait{backface-visibility:hidden}
